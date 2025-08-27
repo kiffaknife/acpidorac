@@ -1,0 +1,157 @@
+<html>
+<head>
+    <title data-i18n="page_title">АСПИДОРАС</title>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<script type="module" src="script.js"></script>
+<table class="main-container" align="center" cellpadding="0" cellspacing="0">
+    <!-- HEADER -->
+    <tr>
+        <td colspan="3">
+            <table style="width: 100%; border-bottom: 2px solid #000;" cellpadding="5" cellspacing="0">
+                <tr>
+                    <td><img src="logo_aspidoras.png" alt="Аспидорас Лого" class="logo-monetka"></td>
+                    <td align="right" class="slogan" data-i18n="slogan">
+                        Выбор миллиардов!
+                    </td>
+                </tr>
+            </table>
+        </td>
+    </tr>
+    <tr>
+        <td colspan="3" style="padding: 5px 0;">
+             <a href="index.html" data-i18n="nav_home">Главная</a> | <a href="hymn.html">Гимн торговой сети</a> | <a href="mailto:tetratv@cumallover.me" data-i18n="nav_email">Написать письмо</a>
+        </td>
+    </tr>
+    <!-- CONTENT -->
+    <tr>
+        <!-- LEFT COLUMN -->
+        <td class="left-column" valign="top">
+            <h2 class="red-title" data-i18n="left_title_stores">Магазины нового поколения</h2>
+            
+            <br><br>
+
+            <form class="poll-form" id="storePollForm">
+                <p><strong data-i18n="poll_question">В каких магазинах самые низкие цены?</strong></p>
+                <input type="radio" name="store" value="aspidoras" id="store_aspidoras"> <label for="store_aspidoras" data-i18n="poll_option_aspidoras">Аспидорас</label><br>
+                <input type="radio" name="store" value="ashan" id="store_ashan"> <label for="store_ashan" data-i18n="poll_option_ashan">Ашан</label><br>
+                <input type="radio" name="store" value="pyaterochka" id="store_pyaterochka"> <label for="store_pyaterochka" data-i18n="poll_option_pyaterochka">Пятерочка</label><br>
+                <input type="radio" name="store" value="lenta" id="store_lenta"> <label for="store_lenta" data-i18n="poll_option_lenta">Лента</label><br>
+                <input type="radio" name="store" value="perekrestok" id="store_perekrestok"> <label for="store_perekrestok" data-i18n="poll_option_perekrestok">Перекресток</label><br>
+                <input type="radio" name="store" value="metro" id="store_metro"> <label for="store_metro" data-i18n="poll_option_metro">Метро</label>
+                <br><br>
+                <input type="submit" value="Голосовать" id="voteButton" data-i18n="poll_vote_button">
+                <input type="button" value="Результаты" id="resultsButton" data-i18n="poll_results_button">
+            </form>
+            <div id="pollResultsDisplay" style="margin-top: 10px; padding: 10px; border: 1px solid #ccc; background-color: #f9f9f9; display: none;">
+                <h3 data-i18n="poll_results_title">Результаты голосования:</h3>
+                <ul id="pollResultsList"></ul>
+            </div>
+            <br>
+            <br>
+            <a href="map.html">Карта расположения магазинов в регионе</a>
+
+        </td>
+
+        <!-- CENTER COLUMN -->
+        <td class="center-column" valign="top">
+            <h2 class="red-title" data-i18n="center_title_vacancies">Горячие вакансии</h2>
+            <ol class="vacancies-list">
+                <li>Оператор ОРТ по ценам</li>
+                <li>Руководитель дивизиона логистики</li>
+                <li>Юрист по недвижимости</li>
+                <li>Специалист по залупе</li>
+                <li>Миньетчик в офис</li>
+                <li>Системный администратор</li>
+                <li>Руководитель группы аналlickтиков</li>
+                <li>Администратор без данных (Oral fuck)</li>
+                <li>Оператор Service Desk (специалист по изнасилованию пользователей)</li>
+                <li>Начальник отдела маркетинга (еблан)</li>
+            </ol>
+
+            <br><br><br>
+
+            <p><span data-i18n="center_download_form_text">Пройти анкету претендента:</span> <a href="https://forms.yandex.ru/u/68aeec3fe010db0b2ad323a9" data-i18n="center_download_form_link">Анкета</a></p>
+
+            <div class="contacts">
+                <strong data-i18n="contacts_address_title">Наш адрес:</strong><br>
+                <span data-i18n="contacts_head_office">Головной офис</span>
+                <br><br>
+                <strong data-i18n="contacts_mailing_address_title">Почтовый адрес:</strong><br>
+                <span data-i18n="contacts_mailing_address_content">Россия, 620100, г. Екатеринбург,<br>Сибирский тракт, 12</span><br>
+                <strong data-i18n="contacts_tel_title">Тел.</strong> (343) 216 - 19 - 70<br>
+                <strong data-i18n="contacts_fax_title">Факс</strong> (343) 216 - 19 - 72<br>
+                <strong data-i18n="contacts_hr_title">Служба персонала:</strong> (343) 216 - 19 - 70<br>
+                <strong data-i18n="contacts_working_hours_title">Режим работы:</strong> <span data-i18n="contacts_working_hours_content">пн.-пт, с 9.00 до 19.00,<br>сб.-вскр. - выходной</span><br>
+                <strong data-i18n="contacts_phone_title">Телефон:</strong><br>
+                (343) 216-19-70<br>
+                <strong data-i18n="contacts_fax_title_2">Факс:</strong><br>
+                (343) 216-19-72
+            </div>
+
+        </td>
+
+        <!-- RIGHT COLUMN -->
+        <td class="right-column" valign="top">
+            <div>
+                <h2 class="red-title" data-i18n="right_title_news">Новости</h2>
+                <div class="news-item">
+                    <a href="#" data-i18n="news_item_1_title"><strong>ОТКРЫЛСЯ НОВЫЙ МАГАЗИН ТС "АСПИДОРАС" в г. ЕКАТЕРИНБУРГ</strong></a><br>
+                    <span>31.07</span><br>
+                    <span data-i18n="news_item_1_desc">Открылся новый гипермаркет ТС "Аспидорас" в г. Екатеринбург по адресу: Дублёр Сибирского тракта, 2</span>
+                </div>
+                 <div class="news-item">
+                    <a href="#" data-i18n="news_item_2_title"><strong>ОТКРЫЛСЯ НОВЫЙ МАГАЗИН ТС "АСПИДОРАС" в г. ЕКАТЕРИНБУРГ по адресу ул. Блюхера, 6С3</strong></a><br>
+                    <span>24.07</span>
+                </div>
+                 <div class="news-item">
+                    <a href="#" data-i18n="news_item_3_title"><strong>ОТКРЫЛСЯ НОВЫЙ МАГАЗИН ТС "АСПИДОРАС" в п. ИСТОК</strong></a><br>
+                    <span>17.07</span><br>
+                    <span data-i18n="news_item_3_desc">Открылся новый магазин ТС "Аспидорас" в п. Исток в жилом комплексе Истокская Легенда</span>
+                </div>
+                
+            </div>
+
+            <br>
+
+            <div>
+                <h2 class="red-title" style="float: left; margin-right: auto;" data-i18n="right_title_about_network">О торговой сети</h2>
+                <h2 class="red-title" style="float: right;" data-i18n="right_title_promo">Акция!</h2>
+                <div style="clear: both;"></div>
+                <table width="100%">
+                    <tr>
+                        <td valign="top" style="padding-right: 15px;">
+                            <p data-i18n="right_about_text_p1">В основе торговой сети АСПИДОРАС лежит крупнейшая оптовая компания R-Modul, основанная в 1994 году, специализирующаяся на продаже шоколада, сигарет и кондитерских изделий.</p>
+                            <p data-i18n="right_about_text_p2">Сегодня торговая сеть АСПИДОРАС - одна из лидирующих торговых сетей Екатеринбурга. В составе сети на январь 2008 г. - 145 магазинов. Из них 15 - универсамов Аспидорас-Супер и 130 - магазины эконом-класса Аспидорас. Наши магазины работают в Свердловской, Челябинской, Тюменской, Курганской, Московской областях, Башкортостане и ХМАО.</p>
+                            <p data-i18n="right_about_text_p3">В сети действует единая система - скидок по дисконтным картам. Оформление всех универсамов решено в едином фирменном стиле. Мы постоянно обновляем ассортимент, предлагаем новинки и размещаем товары таким образом, что бы вы тратили минимум своего времени. Заботясь о своих покупателях, мы проводим удобную ценовую политику, предоставляем дополнительные скидки, проводим розыгрыши призов.</p>
+                            <p data-i18n="right_about_text_p4">Торговая сеть развивается, открывая новые универсамы в Екатеринбурге, области и регионах. Привлекая новых покупателей и совершенствуя технологии.</p>
+                        </td>
+                        <td valign="top" style="width: 150px;">
+                            <img src="promo_bag.png" alt="Промо 1" class="promo-img">
+                            <img src="promo_fish.png" alt="Промо 2" class="promo-img">
+                            <img src="promo_person.png" alt="Промо 3" class="promo-img">
+                            <a href="#" data-i18n="right_link_all_promo_items">Посмотреть все товары участвующие в Акции</a>
+                        </td>
+                    </tr>
+                </table>
+            </div>
+
+        </td>
+    </tr>
+
+    <!-- FOOTER -->
+    <tr>
+        <td colspan="3" style="padding-top: 20px;">
+            <hr>
+            <span data-i18n="footer_made_by">Сделано в студии</span> <a href="#">«Brat'ya Dolboyoby»</a>
+
+        </td>
+    </tr>
+
+</table>
+
+
+</body>
+</html>

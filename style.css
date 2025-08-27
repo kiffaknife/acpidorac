@@ -1,0 +1,113 @@
+body {
+    background-color: #e0e8f8;
+    font-family: Arial, Verdana, sans-serif;
+    font-size: 12px;
+    color: #000;
+}
+
+a {
+    color: #0000ff;
+    text-decoration: underline;
+}
+
+a:hover {
+    text-decoration: none;
+}
+
+.main-container {
+    width: 980px;
+    background-color: #e0e8f8;
+    border-collapse: collapse;
+}
+
+.red-title {
+    color: #ff0000;
+    font-size: 14px;
+    font-weight: bold;
+    margin-top: 0;
+}
+
+/* --- COLUMNS --- */
+
+.left-column {
+    width: 200px;
+    padding-right: 20px;
+    vertical-align: top;
+}
+
+.center-column {
+    width: 300px;
+    padding-right: 20px;
+    vertical-align: top;
+}
+
+.right-column {
+    width: 460px;
+    vertical-align: top;
+}
+
+
+/* --- LEFT COLUMN STYLES --- */
+
+.poll-form {
+    border: 1px solid #999;
+    padding: 10px;
+    background-color: #f0f8ff;
+}
+
+.poll-form p {
+    margin: 0 0 5px 0;
+}
+
+/* --- CENTER COLUMN STYLES --- */
+
+.vacancies-list {
+    padding-left: 20px;
+    margin-top: 5px;
+}
+
+.vacancies-list li {
+    margin-bottom: 5px;
+}
+
+.contacts {
+    line-height: 1.4;
+}
+
+
+/* --- RIGHT COLUMN STYLES --- */
+
+.news-item {
+    margin-bottom: 15px;
+}
+
+.news-item span {
+    color: #555;
+    font-size: 11px;
+}
+
+.subscribe-form {
+    border: 1px solid #999;
+    padding: 5px;
+    font-size: 11px;
+}
+
+.promo-img {
+    width: 150px;
+    display: block;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+}
+
+/* Adjustments for logo sizes in the header */
+.logo-monetka {
+    max-height: 70px;
+    height: auto; /* Maintain aspect ratio */
+    width: auto;
+}
+
+.slogan {
+    font-size: 24px; /* Make the slogan larger */
+    font-weight: bold;
+    color: #333; /* Optional: Adjust color for better contrast */
+}
